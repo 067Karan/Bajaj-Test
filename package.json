@@ -1,0 +1,14 @@
+{
+  "name": "bfhl-bajaj-project",
+  "version": "1.0.0",
+  "description": "Bajaj Finserv Health - BFHL Challenge",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "cd backend && node index.js",
+    "dev": "cd backend && node index.js",
+    "build": "echo 'No build needed for this project'"
+  },
+  "keywords": ["bfhl", "bajaj", "challenge"],
+  "author": "Karan Singh Bisht",
+  "license": "MIT"
+}

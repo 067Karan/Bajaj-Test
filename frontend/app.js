@@ -16,6 +16,14 @@ const defaultInput = [
   "G->H", "G->H", "G->I",
   "hello", "1->2", "A->"
 ];
+
+// Set API URL based on environment
+if (typeof API_CONFIG !== 'undefined') {
+  document.getElementById("apiUrl").value = API_CONFIG.getApiUrl();
+} else {
+  document.getElementById("apiUrl").value = 'http://localhost:5000';
+}
+
 document.getElementById("nodeInput").value = JSON.stringify(defaultInput, null, 2);
 
 function renderNode(nodeName, childrenObject) {

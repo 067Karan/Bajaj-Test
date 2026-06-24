@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: bfhl-backend
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node index.js
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: FULL_NAME
+        value: john_doe
+      - key: DOB
+        value: "17091999"
+      - key: EMAIL_ID
+        value: john.doe@college.edu
+      - key: COLLEGE_ROLL_NUMBER
+        value: "21CS1001"
+
+  - type: static
+    name: bfhl-frontend
+    staticPublishPath: ./frontend
+    envVars:
+      - key: API_URL
+        value: https://bfhl-backend.onrender.com
